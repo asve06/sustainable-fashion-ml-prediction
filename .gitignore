@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment variables
+.env
+.env.*
+
+# Local editor and assistant tooling
+.atl/
+.opencode/
+.cursor/
+.vscode/
+.idea/
+
+# Notebook checkpoints
+.ipynb_checkpoints/

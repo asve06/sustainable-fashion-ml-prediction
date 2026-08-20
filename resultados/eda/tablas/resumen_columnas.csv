@@ -1,0 +1,24 @@
+columna,tipo,nulos,unicos
+Order_ID,object,0,17000
+Order_Date,datetime64[ns],0,731
+Customer_Location,object,0,17
+Customer_ID,object,0,17000
+Age,int64,0,36
+Occupation,object,0,639
+Gender,object,0,3
+Category_Name,object,0,6
+Category_ID,object,0,6
+Product_ID,object,0,14625
+Product_Name,object,0,24
+Quantity_Sold,int64,0,5
+Material,object,0,5
+Unit_Price ($),int64,0,47
+Total_Revenue ($),int64,0,154
+Eco_Certification,object,1669,4
+Manufacturing_Emission (kg CO2),float64,0,1301
+Water_Usage (liters),int64,0,2499
+Percentage_Recycled_Material (%),int64,0,91
+Carbon_Offset_Investment ($),float64,0,66
+Return_Status,object,0,2
+Return_Reason,object,14993,5
+Customer_Feedback,object,0,4
